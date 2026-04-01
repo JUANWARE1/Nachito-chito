@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+server/.env
+client/.env
+
+# Build folders
+dist/
+build/
+
+# Vite
+client/dist/
+
+# NestJS
+server/dist/
+
+# Database local
+server/nachito_chito.db
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
